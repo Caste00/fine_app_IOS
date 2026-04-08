@@ -1,0 +1,41 @@
+[
+	{
+		"id": 1,
+		"name": "Vaso in ceramica",
+		"description": "Vaso in ceramica antico",
+		"state": "Ottimo",
+		"payment": ["Contanti"],
+		"isFavorite": false,
+		"coordinates": {
+            "longitude": 9.186098679241212,
+            "latitude": 45.465739148251544
+        },
+        "imageName": "vaso"
+	},
+	{
+		"id": 2,
+		"name": "Poltrona",
+		"description": "Poltrona di pelle",
+		"state": "Buono",
+		"payment": ["Contanti", "Paypal"],
+		"isFavorite": false,
+		"coordinates": {
+            "longitude": 8.619351910022118,
+            "latitude": 45.42584930858973
+        },
+        "imageName": "poltrona"
+	},
+		{
+		"id": 3,
+		"name": "Tavolo",
+		"description": "Tavolo moderno nuovo",
+		"state": "Nuovo",
+		"payment": ["Contanti"],
+		"isFavorite": false,
+		"coordinates": {
+            "longitude": 11.2542,
+            "latitude": 43.7714
+        },
+        "imageName": "tavolo"
+	},
+]
